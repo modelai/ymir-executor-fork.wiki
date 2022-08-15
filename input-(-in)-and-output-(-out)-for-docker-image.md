@@ -3,6 +3,7 @@
 /in
 ├── annotations  # annotation files folder
 ├── assets  # image files folder
+├── models # optional for training task: weight files folder
 ├── config.yaml  # hyper-parameter config file
 ├── env.yaml  # ymir config file
 ├── candidate-index.tsv # training index file
@@ -24,6 +25,8 @@ learning_rate: 0.0001
 num_workers: 2
 task_id: t000000100000166d7761660213748
 weight_save_interval: 100
+pretrained_model_params: ['/in/models/pretrained.pth']  # optional, for training task only, weight files.
+model_params_path: ['/in/models/checkpoint.pth']  # for infer and mining task, weight files
 ```
 
 ## /in/env.yaml training task example
