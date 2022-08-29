@@ -1,5 +1,6 @@
-# 0. import extra model
+# import extra model
 
+## import extra model for yolov5
 - create a tar file with weight file `best.pt` and config file `ymir-info.yaml`
 ```
 $ tar -cf yolov5_best.tar best.pt ymir-info.yaml
@@ -19,6 +20,14 @@ task_context:
 ```
 
 ![图片](https://user-images.githubusercontent.com/5005182/184783723-1ce48603-1254-4ed9-90ba-c1dd8510dc79.png)
+
+## import extra model for mmdetection yolox
+- download model weight from [mmdetection-yolox](https://github.com/open-mmlab/mmdetection/tree/master/configs/yolox)
+- create or download [ymir-info.yaml](https://github.com/yzbx/ymir-executor-fork/releases/download/dataset/ymir-info.yaml)
+- create tar file
+```
+tar -cf ymir1.1.0-mmdet-yolox-coco-weight.tar ymir-info.yaml yolox_*_8x8_300e_coco_*.pth
+```
 
 # 1. training a model
 
