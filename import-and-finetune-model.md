@@ -14,7 +14,7 @@ models:
 task_context:
   executor: youdaoyzbx/ymir-executor:ymir1.1.0-yolov5-cu102-tmi
   mAP: 0.7413740744410195
-  producer: ymir
+  producer: ymir  # producer must be ymir!!!
   task_parameters: '{"keywords": ["dog"]}'
 ```
 
