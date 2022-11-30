@@ -19,7 +19,7 @@ stages:
     stage_name: best
     timestamp: 1669186346
 task_context:
-  executor: youdaoyzbx/ymir-executor:ymir2.0.0-yolov5-tensorrt-cu111-tmi
+  executor: youdaoyzbx/ymir-executor:ymir2.0.0-yolov5-cu111-tmi
   mAP: 0.8349897782446034
   producer: ymir
   task_parameters: '{"keywords": ["dog"]}'
